@@ -1,0 +1,6 @@
+{
+  "name": "Baby Tracker AI",
+  "description": "A mobile-optimized baby tracker to log feedings, sleep, and diaper changes, with AI-powered summaries and insights.",
+  "requestFramePermissions": [],
+  "prompt": ""
+}
